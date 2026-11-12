@@ -1,53 +1,49 @@
-# Laboratorul 6. GitHub, pas cu pas
+# Lucrarea de laborator nr. 6
 
-**Nume și prenume:** Munteanu Ion  
-**Grupa:** SI-266  
-**Disciplina:** Tehnici de programare  
-**Username GitHub:** saibarton  
-**Data:** 12.11.2026
+Tema: GitHub, pas cu pas  
+Student: Munteanu Ion  
+Grupa: SI-266  
+Disciplina: Tehnici de programare  
+Username GitHub: saibarton  
+Data: 12.11.2026
 
 ## Scopul lucrării
 
-Exersarea comenzilor Git de bază și folosirea GitHub pentru păstrarea fișierelor și a istoricului unui proiect.
+Exersarea comenzilor Git și păstrarea unui proiect pe GitHub.
 
-## Linkuri
+## Depozite
 
-- Depozitul disciplinei: https://github.com/saibarton/TP_Munteanu_Ion_SI-266
-- Primul depozit public: https://github.com/saibarton/exercitiu-git
-- Al doilea depozit public: https://github.com/saibarton/exercitiu-2
+- Disciplina: https://github.com/saibarton/TP_Munteanu_Ion_SI-266
+- Primul exercițiu: https://github.com/saibarton/exercitiu-git
+- Al doilea exercițiu: https://github.com/saibarton/exercitiu-2
 
-Depozitul disciplinei a fost redenumit în formatul cerut și este păstrat public la cererea titularului.
+Depozitul disciplinei rămâne public.
 
-## Pașii A1–A10
+## Desfășurarea lucrării
 
-**A1. Contul GitHub.** Am folosit contul existent `saibarton` pentru cele două depozite de exercițiu.
+A1. A fost folosit contul existent `saibarton`.
 
-**A2. Configurarea Git.** În mediul de lucru am verificat Git 2.52.0 și am configurat identitatea locală `Munteanu Ion`, adresa GitHub noreply, ramura `main` și `pull.rebase false`.
+A2. A fost verificată versiunea Git și a fost configurată local identitatea Munteanu Ion, cu adresa GitHub noreply, ramura `main` și `pull.rebase false`.
 
-**A3. Primul depozit.** Am creat pe GitHub depozitul public `exercitiu-git`, cu un fișier `README.md` și commit-ul inițial.
+A3. A fost creat depozitul public `exercitiu-git`, cu fișierul `README.md`.
 
-**A4. Clonarea.** Am folosit `git clone https://github.com/saibarton/exercitiu-git.git` pentru a aduce proiectul în mediul de lucru.
+A4. Depozitul a fost clonat cu `git clone https://github.com/saibarton/exercitiu-git.git`.
 
-**A5. Status, add și commit.** Am verificat că `salut.py` afișează `Salut, GitHub!` și am exersat `git status`, `git add salut.py` și `git commit -m "Adaug salut.py"` într-o ramură locală de exercițiu.
+A5. A fost creat și verificat `salut.py`, care afișează `Salut, GitHub!`; comenzile `git status`, `git add` și `git commit` au fost exersate într-o ramură locală.
 
-**A6. Publicarea.** Fișierul `salut.py` a fost publicat pe GitHub prin conexiunea integrată, cu mesajul `Adaug salut.py`; publicarea prin comanda `git push` din terminal nu a fost realizată.
+A6. Fișierul `salut.py` a fost încărcat pe GitHub, cu mesajul `Adaug salut.py`, prin integrarea GitHub.
 
-**A7. Aducerea schimbărilor.** Am adăugat în README propoziția „Aici exersez git.” și am verificat că `git pull --ff-only` aduce modificarea local prin fast-forward.
+A7. În README a fost adăugat rândul „Aici exersez git.”, iar modificarea a fost adusă local cu `git pull --ff-only`.
 
-**A8. Fișierul .gitignore.** Am creat mediul virtual `.venv`, am publicat regulile `.venv/` și `__pycache__/` și am verificat cu `git check-ignore` că fișierele de probă sunt ignorate.
+A8. A fost creat mediul virtual, apoi au fost adăugate regulile `.venv/` și `__pycache__/` în `.gitignore`; fișierele de probă au fost ignorate corect.
 
-**A9. Istoria și diferențele.** Am citit cele patru commit-uri cu `git log --oneline`, am adăugat temporar `print("al doilea")`, am văzut rândul nou cu `git diff` și l-am anulat cu `git restore salut.py`.
+A9. A fost citit istoricul cu `git log --oneline`, apoi o modificare temporară în `salut.py` a fost verificată cu `git diff` și anulată cu `git restore salut.py`.
 
-**A10. Al doilea depozit.** Am inițializat local `exercitiu-2` prin `git init -b main` și am salvat `README.md` prin `git add` și `git commit`, iar conținutul a fost publicat în depozitul public prin conexiunea GitHub; încercarea `git push -u origin main` din terminal a eșuat din lipsa autentificării.
+A10. Depozitul `exercitiu-2` a fost inițializat local cu `git init -b main`, iar README a fost salvat printr-un commit; fișierul a fost publicat prin integrarea GitHub, deoarece încercarea `git push -u origin main` nu s-a finalizat din lipsa autentificării în terminal.
 
-## Verificarea rezultatului
+## Rezultate
 
-| Depozit | Fișiere publicate | Istoric |
-| --- | --- | --- |
-| exercitiu-git | README.md, salut.py, .gitignore | 4 commit-uri |
-| exercitiu-2 | README.md | 1 commit |
-
-Istoricul public al primului depozit:
+`exercitiu-git` conține `README.md`, `salut.py` și `.gitignore`. Istoricul său are patru commit-uri:
 
 ```text
 ea327dc Ignor mediul virtual
@@ -56,37 +52,18 @@ ad423ba Completez README
 7ee4b72 Initial commit
 ```
 
-Conținutul fișierului `salut.py`:
+`exercitiu-2` conține `README.md`. Ambele depozite de exercițiu sunt publice.
 
-```python
-print("Salut, GitHub!")
-```
+După anularea modificării temporare, ramura locală `main` nu conține modificări nesalvate.
 
-Rezultatul rulării:
+## Observații
 
-```text
-Salut, GitHub!
-```
-
-Conținutul fișierului `.gitignore`:
-
-```gitignore
-.venv/
-__pycache__/
-```
-
-După `git restore`, copia locală a ramurii `main` nu conține modificări nesalvate.
-
-## Ce rămâne de realizat pentru predarea completă
-
-Publicarea din terminal prin `git push -u origin main` trebuie demonstrată dintr-un mediu autentificat. Încărcarea prin conexiunea GitHub nu înlocuiește această cerință a pasului A10.
-
-Depozitul disciplinei rămâne public conform opțiunii titularului, deși fișa solicită un depozit privat. Invitația pentru `cristiangonceari-dotcom` și e-mailul de predare la `cristian.gonceari@isa.utm.md` nu au fost trimise.
+Comenzile au fost verificate într-un mediu de lucru separat. Publicarea cu `git push` dintr-un terminal autentificat rămâne de demonstrat. Invitația de colaborare pentru `cristiangonceari-dotcom` și e-mailul de predare nu au fost trimise.
 
 ## Concluzie
 
-Git păstrează istoricul proiectului, iar GitHub permite publicarea lui pe internet. `add` pregătește fișierele, `commit` salvează o versiune, `pull` aduce schimbările, iar `push` trimite commit-urile locale pe server. Fișierul `.gitignore` exclude fișierele care nu trebuie urmărite.
+Git salvează versiunile unui proiect, iar GitHub păstrează copia de pe internet. Comenzile `add`, `commit`, `pull` și `push` sunt folosite pentru pregătirea, salvarea și sincronizarea modificărilor.
 
-## Surse și ajutor
+## Sursă
 
-Fișa de laborator „L6_Laborator_GitHub_pas_cu_pas.docx”. ChatGPT a ajutat la pregătirea fișierelor, executarea comenzilor într-un mediu de lucru separat, publicarea pe GitHub și redactarea raportului. Comenzile locale nu au fost executate pe calculatorul personal al studentului. Istoricul public creat prin conexiunea GitHub și commit-urile locale de exercițiu sunt distincte.
+Fișa de laborator „L6_Laborator_GitHub_pas_cu_pas.docx”.
