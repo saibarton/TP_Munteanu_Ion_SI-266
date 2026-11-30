@@ -18,6 +18,7 @@ Depozit pentru lucrările de laborator la disciplina Tehnici de programare și p
 - Laboratorul 7 — [colecții și compararea capturilor Linux](Laborator_7).
 - Laboratorul 8 — [funcții, excepții și analiza auth.log](Laborator_8).
 - Laboratorul 9 — [obiecte și clase: procese și evenimente Windows](Laborator_9).
+- Laboratorul 10 — [with și pytest: amprente de fișiere, forensics și teste](Laborator_10); [program Python](L10_TP_Munteanu_Ion_SI-266.py).
 - Atestarea 1 — `Examen/1/Munteanu_Ion/main.py` și `checker.py`.
 
 ## Rularea atestării
@@ -41,3 +42,18 @@ python L9_TP_Munteanu_Ion_SI-266.py
 ```
 
 Se rulează câte o comandă, în funcție de lucrarea aleasă. Opțiunea `p` pregătește folderul de predare. Folderele `Laborator_7`, `Laborator_8` și `Laborator_9` sunt deja generate și conțin codul, capturile de laborator și testele din șabloane.
+
+## Rularea laboratorului 10
+
+```sh
+python L10_TP_Munteanu_Ion_SI-266.py
+```
+
+Pentru teste, instalează `pytest` și rulează din folderul `Laborator_10`:
+
+```sh
+python -m pip install pytest
+python -m pytest -q arsenal/forensics/test_amprente.py
+cd reparare
+python -m pytest -q
+```
